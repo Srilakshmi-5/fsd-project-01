@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="journal-body">
+  <header>
+    <h1>🌸 My Digital Journal</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <div class="journal-container">
+    <textarea id="entry" placeholder="Write your thoughts..."></textarea>
+    <button onclick="saveEntry()">Save Entry</button>
+
+    <h3>Your Entries</h3>
+    <div id="entries"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
